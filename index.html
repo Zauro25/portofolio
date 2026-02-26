@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Muhammad Zauro Asshowabi - Portfolio</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							heroNavy: '#0f2747',
+							softOrange: '#f6e8d6',
+							warmOrange: '#e5c6a0'
+						}
+					}
+				}
+			};
+		</script>
+	</head>
+	<body class="bg-softOrange text-slate-900">
+		<nav class="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
+			<div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6">
+				<a class="text-lg font-bold" href="#home">Muhammad Zauro Asshowabi</a>
+
+				<button
+					id="menuButton"
+					class="rounded-md border border-slate-300 px-3 py-2 text-sm font-medium lg:hidden"
+					type="button"
+					aria-expanded="false"
+					aria-controls="mobileMenu"
+				>
+					Menu
+				</button>
+
+				<div class="hidden items-center gap-6 lg:flex">
+					<a class="font-medium text-slate-700 hover:text-slate-950" href="#home">Home</a>
+					<a class="font-medium text-slate-700 hover:text-slate-950" href="#projects">Project</a>
+					<a class="font-medium text-slate-700 hover:text-slate-950" href="#about">About</a>
+				</div>
+			</div>
+
+			<div id="mobileMenu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+				<div class="mx-auto grid max-w-6xl gap-2 px-4 py-3 md:px-6">
+					<a class="rounded-md px-3 py-2 font-medium text-slate-700 hover:bg-slate-100" href="#home">Home</a>
+					<a class="rounded-md px-3 py-2 font-medium text-slate-700 hover:bg-slate-100" href="#projects">Project</a>
+					<a class="rounded-md px-3 py-2 font-medium text-slate-700 hover:bg-slate-100" href="#about">About</a>
+				</div>
+			</div>
+		</nav>
+
+		<section id="home" class="flex min-h-screen items-center justify-center bg-heroNavy px-4 pb-16 pt-28 text-center text-white">
+			<div class="mx-auto max-w-4xl">
+				<h1 class="text-4xl font-extrabold leading-tight md:text-6xl">Muhammad Zauro Asshowabi</h1>
+				<p class="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-100 md:text-lg">
+					Final Year Information Systems student with a strong focus on web development and UI/UX-oriented systems,
+					combining technical depth with practical project experience. Experienced in building full-stack and backend
+					using JavaScript, Python, and Go, with hands-on work in React, Django REST Framework, and Go Gin, Known
+					for being adaptable, fast learner, and comfortable collaborating across roles, especially between frontend and
+					backend teams. Passionate about creating structured, scalable, and user-friendly digital solutions, not just
+					code that “works”, but systems that make sense for real users.
+				</p>
+			</div>
+		</section>
+
+		<section id="projects" class="scroll-mt-28 bg-softOrange py-16">
+			<div class="mx-auto max-w-6xl px-4 md:px-6">
+				<div class="mb-10 text-center">
+					<h2 class="text-3xl font-bold">My Projects</h2>
+					<p class="mt-2 text-slate-700">Ini adalah beberapa project eksperimenku</p>
+				</div>
+
+				<div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+					<article class="flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md">
+						<img src="assets/sidapus.png" class="h-52 w-full object-cover" alt="Sidapus" />
+						<div class="flex flex-1 flex-col p-5">
+							<h3 class="text-lg font-bold">Sidapus - Library Data Management System (Yogyakarta)</h3>
+							<p class="mt-1 text-sm font-medium text-slate-600">Backend Developer</p>
+							<p class="mt-3 text-sm leading-relaxed text-slate-700">
+								Developed backend for a web-based library data management system used across the Yogyakarta region,
+								designed scalable RESTful APIs using Golang (Gin), and collaborated closely with frontend teams for
+								smooth integration.
+							</p>
+							<a
+								href="https://github.com/Zauro25/Sidapus.git"
+								target="_blank"
+								class="mt-5 inline-flex items-center justify-center rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+							>
+								Lihat Detail
+							</a>
+						</div>
+					</article>
+
+					<article class="flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md">
+						<img src="assets/complitrack.png" class="h-52 w-full object-cover" alt="CompliTrack" />
+						<div class="flex flex-1 flex-col p-5">
+							<h3 class="text-lg font-bold">CompliTrack - Policy & Compliance Management System</h3>
+							<p class="mt-1 text-sm font-medium text-slate-600">Laravel Fullstack Developer</p>
+							<p class="mt-3 text-sm leading-relaxed text-slate-700">
+								Designed and implemented a role-based policy & compliance management system with Laravel (MVC),
+								including backend architecture, RBAC via middleware, and relational data design for policies,
+								checklists, evidence, and audit logs.
+							</p>
+							<a
+								href="https://github.com/Zauro25/CompliTrack.git"
+								target="_blank"
+								class="mt-5 inline-flex items-center justify-center rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+							>
+								Lihat Detail
+							</a>
+						</div>
+					</article>
+
+					<article class="flex h-full flex-col overflow-hidden rounded-xl bg-white shadow-md md:col-span-2 xl:col-span-1">
+						<img src="assets/presensi.jpeg" class="h-52 w-full object-cover" alt="Smart Attendance System" />
+						<div class="flex flex-1 flex-col p-5">
+							<h3 class="text-lg font-bold">Smart Attendance System for Islamic Boarding School (PPM Jogja)</h3>
+							<p class="mt-1 text-sm font-medium text-slate-600">Fullstack Developer</p>
+							<p class="mt-3 text-sm leading-relaxed text-slate-700">
+								Built a facial recognition-based attendance system using Django REST Framework and React.js with
+								real-time face detection (HOG + SVM), digital permission workflows, recap dashboard, and role-based
+								access control for secure school operations.
+							</p>
+							<a
+								href="https://github.com/Zauro25/sistem-presensi-pengenalan-wajah.git"
+								target="_blank"
+								class="mt-5 inline-flex items-center justify-center rounded-md bg-slate-900 px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+							>
+								Lihat Detail
+							</a>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="scroll-mt-28 bg-[#efddc5] py-16">
+			<div class="mx-auto max-w-6xl px-4 md:px-6">
+				<div class="mb-10 text-center">
+					<h2 class="text-3xl font-bold">About Me</h2>
+				</div>
+
+				<div class="grid items-center gap-8 md:grid-cols-2">
+					<div class="text-center md:text-right">
+						<img
+							src="assets/images (1).jpg"
+							alt="Muhammad Zauro Asshowabi"
+							class="mx-auto h-[300px] w-[300px] rounded-lg object-cover shadow-lg md:ml-auto md:mr-0"
+						/>
+					</div>
+					<div class="space-y-4 text-slate-800">
+						<p>
+							Final Year Information Systems student with a strong focus on web development and UI/UX-oriented systems,
+							combining technical depth with practical project experience.
+						</p>
+						<p>
+							Experienced in building full-stack and backend using JavaScript, Python, and Go, with hands-on work in
+							React, Django REST Framework, and Go Gin.
+						</p>
+						<p>
+							Known for being adaptable, fast learner, and comfortable collaborating across roles, especially between
+							frontend and backend teams. Passionate about creating structured, scalable, and user-friendly digital
+							solutions, not just code that “works”, but systems that make sense for real users.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="border-t border-[#ddbf94] bg-softOrange">
+			<div class="mx-auto max-w-6xl px-4 py-4 md:px-6">
+				<div class="flex flex-col items-center justify-between gap-3 md:flex-row">
+					<span class="text-sm text-slate-700">&copy; 2026 Muhammad Zauro Asshowabi</span>
+					<nav class="flex flex-wrap items-center justify-center gap-4 text-sm">
+						<a class="text-slate-700 hover:text-slate-900" href="https://www.instagram.com/zauro.zaa" target="_blank">Instagram</a>
+						<a class="text-slate-700 hover:text-slate-900" href="https://github.com/Zauro25" target="_blank">Github</a>
+						<a class="text-slate-700 hover:text-slate-900" href="https://www.linkedin.com/in/muhammad-zauro-asshowabi-50a279244/" target="_blank">LinkedIn</a>
+						<a class="text-slate-700 hover:text-slate-900" href="https://zauro25.github.io" target="_blank">Projects</a>
+					</nav>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			const menuButton = document.getElementById('menuButton');
+			const mobileMenu = document.getElementById('mobileMenu');
+
+			menuButton?.addEventListener('click', () => {
+				const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+				menuButton.setAttribute('aria-expanded', String(!isExpanded));
+				mobileMenu?.classList.toggle('hidden');
+			});
+		</script>
+	</body>
+</html>
